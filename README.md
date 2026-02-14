@@ -69,7 +69,7 @@ java -version
 **1. Clone the repository**
 
 ```bash
-git clone <GITHUB_REPO_URL>
+git clone https://github.com/MiladTehrany/academic-enrollment-system.git
 cd academic-enrollment-system
 ```
 
